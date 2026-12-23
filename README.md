@@ -23,6 +23,8 @@
 
 I build **agentic AI systems and full-stack products** — multi-agent workflows, RAG pipelines, and the interfaces people actually use. B.Tech CSE (IoT & Data Science) @ Amrapali University, class of 2029, based in Haldwani, Uttarakhand.
 
+<img src="./assets/missions.jpg" width="100%" />
+
 ## 🚀 MISSION CARDS
 
 | Mission | What it is | Proof |
@@ -33,6 +35,8 @@ I build **agentic AI systems and full-stack products** — multi-agent workflows
 | **Kreo** | Product built at Kreodev | Millions of post views, considerable downloads |
 | **DharmaMath** | Buddhist principles formalized for LLM alignment — Markov chains, Z3 verification, constrained MDPs | Research paper |
 | **ERABIN / KreoAssist** | IoT + AI builds with ESP32/Arduino and OpenCV | Hardware meets cloud |
+
+<img src="./assets/proof.jpg" width="100%" />
 
 ## 🏆 PROOF WALL
 
@@ -55,7 +59,7 @@ When not shipping: classical vocals, Bhavarth playlists, hackathons, and startup
 
 <div align="center">
 
-🐠 **Oscar — Chief Morale Officer.** Red-and-blue betta. Supervises all deployments from his tank.
+<img src="./assets/oscar.jpg" width="100%" />
 
 **BHAVESH.EXE — always building.**
 
